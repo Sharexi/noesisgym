@@ -2,17 +2,17 @@
   "rental": {
     "rtx-3090": {
       "low": 0.096,
-      "typical": 0.213,
-      "high": 0.4,
-      "offers": 60,
-      "asOf": "2026-12-16"
+      "typical": 0.201,
+      "high": 0.373,
+      "offers": 64,
+      "asOf": "2026-12-17"
     },
     "rtx-4090": {
       "low": 0.067,
-      "typical": 0.427,
-      "high": 0.467,
+      "typical": 0.44,
+      "high": 0.52,
       "offers": 64,
-      "asOf": "2026-12-16"
+      "asOf": "2026-12-17"
     },
     "rtx-5090": {
       "low": 0.187,
